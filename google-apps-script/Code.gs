@@ -2,10 +2,10 @@
 // Paste this into Extensions > Apps Script of the RSVP spreadsheet, then deploy as a web app
 // (see google-apps-script/README.md).
 
-const SPREADSHEET_ID = "1rvWUK_YigUaYWHW3VcvV6hj_JPaB9k-5r6T6Ot9JrMA";
+const SPREADSHEET_ID = "1_TxErvocjrnpGLBgIMCnbTf1Rma4kEA8cfRdtNtmagA";
 const SHEET_NAME = "RSVP";
 const HEADERS = ["Timestamp", "Name", "Mobile", "Attending", "Guests", "Invited As"];
-const HEADER_BG = "#33401E";
+const HEADER_BG = "#4A0E17";
 
 // Creates the RSVP tab with styled headers. Safe to run more than once.
 function setup() {

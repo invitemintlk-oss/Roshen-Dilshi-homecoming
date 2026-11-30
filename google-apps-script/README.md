@@ -1,7 +1,7 @@
 # RSVP → Google Sheet
 
 RSVPs from the site are saved to the **RSVP** tab of
-[this spreadsheet](https://docs.google.com/spreadsheets/d/1rvWUK_YigUaYWHW3VcvV6hj_JPaB9k-5r6T6Ot9JrMA/edit).
+[this spreadsheet](https://docs.google.com/spreadsheets/d/1_TxErvocjrnpGLBgIMCnbTf1Rma4kEA8cfRdtNtmagA/edit).
 
 Columns: **Timestamp · Name · Mobile · Attending · Guests · Invited As**
 ("Invited As" is the guest name from their personal invite link, blank for the general link.)
