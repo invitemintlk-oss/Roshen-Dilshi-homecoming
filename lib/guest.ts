@@ -33,15 +33,16 @@ export function guestFromParam(param: string): string {
   return cleanName(name);
 }
 
-// WhatsApp message sent with each guest link. `name` is the display name; the
-// "Dear" prefix is never repeated because the greeting already adds it.
+// WhatsApp message sent with each guest link. `name` is the display name, which never
+// contains "Dear": the greeting adds it, so choosing the Dear prefix can't give "Dear Dear".
+// `couple` is signed groom first, e.g. "Roshen & Dilshi".
 export function invitationMessage(name: string, link: string, couple: string): string {
   return [
     `Dear ${name} ❤️`,
-    "With great joy, we warmly invite you to celebrate our homecoming. It would mean the world to us to share this special day with you.",
-    "Your presence will make our celebration complete.",
-    "Please view the invitation and all the details here 🌐:",
+    "With joyful hearts, we warmly invite you to our homecoming celebration as we begin our new journey together as husband and wife.",
+    "Please view our homecoming invitation and all the event details through the link below 🌐:",
     link,
+    "Your presence would truly mean the world to us, and we would be honored to celebrate this beautiful moment together.",
     `With love,\n❤️ ${couple}`,
   ].join("\n\n");
 }

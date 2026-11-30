@@ -123,6 +123,11 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
             <span>{wedding.partner2}</span>
           </h1>
           <p className="hero-line">are home as husband and wife, and the party is going full Bollywood!</p>
+          {guest && (
+            <p className="hero-guest">
+              We cordially invite <strong>{guest}</strong> to celebrate our {wedding.eventName.toLowerCase()} with us.
+            </p>
+          )}
           <Divider />
 
           <div className="date-strip" aria-label={`${wedding.weekday}, ${wedding.dateLong} at ${wedding.timeLabel}`}>
@@ -143,10 +148,7 @@ export default function Invitation({ guest = "" }: { guest?: string }) {
 
         {/* ============ INVITATION CARD ============ */}
         <section id="card" className="invite-card rise" aria-label="Invitation">
-          <p className="ic-text">
-            {guest ? <>We joyfully invite</> : <>We joyfully invite you</>}
-          </p>
-          {guest && <p className="ic-guest">{guest}</p>}
+          <p className="ic-text">We cordially invite you</p>
           <p className="ic-text">to the homecoming celebration of</p>
           {wedding.families.map((f, i) => (
             <div key={f.name} className="ic-family">

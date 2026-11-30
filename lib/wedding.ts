@@ -7,7 +7,7 @@ export const wedding = {
 
   // Public address of the site, used for guest links and link previews.
   // Leave empty to use whatever domain the admin page is opened on.
-  baseUrl: "",
+  baseUrl: "https://roshen-dilshi-homecoming.vercel.app",
 
   eventName: "Homecoming",
   dateShort: "29 . 08 . 27",
@@ -69,8 +69,11 @@ export const wedding = {
 
 export const coupleNames = `${wedding.partner1} & ${wedding.partner2}`;
 
+// Names as the couple signs them, in the card order (groom first), e.g. on the WhatsApp message
+export const signedNames = wedding.families.map((f) => f.name).join(" & ");
+
 // Link-preview image for WhatsApp, Facebook, etc.
-export const ogImage = { url: "/assets/og-roshen-dilshi.jpg", width: 1200, height: 1200, alt: `${coupleNames} · ${wedding.eventName}` };
+export const ogImage = { url: "/assets/og-roshen-dilshi-homecoming.jpg", width: 1200, height: 1200, alt: `${coupleNames} · ${wedding.eventName}` };
 
 export const mapsLink =
   "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(wedding.venue.mapQuery);

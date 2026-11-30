@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { cleanName, displayName, invitationMessage, prefixOptions, type Prefix } from "@/lib/guest";
-import { coupleNames, wedding } from "@/lib/wedding";
+import { coupleNames, signedNames, wedding } from "@/lib/wedding";
 import styles from "./admin.module.css";
 
 function baseUrl() {
@@ -43,7 +43,7 @@ export default function LinkGenerator() {
     setError("");
     const display = displayName(prefix, guest);
     const link = `${baseUrl()}/${encodeURIComponent(display)}`;
-    setResult({ link, message: invitationMessage(display, link, coupleNames) });
+    setResult({ link, message: invitationMessage(display, link, signedNames) });
     setStale(false);
   }
 
@@ -63,7 +63,7 @@ export default function LinkGenerator() {
     <div className={styles.page}>
       <main className={styles.card}>
         <h1 className={styles.title}>{coupleNames}</h1>
-        <p className={styles.sub}>Personalised link &amp; WhatsApp message</p>
+        <p className={styles.sub}>Homecoming invitation link &amp; WhatsApp message</p>
 
         <form onSubmit={generate} noValidate>
           <div className={styles.row}>

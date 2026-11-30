@@ -2,6 +2,7 @@
   min-height: 100vh;
   padding: 2.5rem 1rem 4rem;
   background: var(--bg);
+  color: var(--ink); /* the invitation sets light text site-wide; the admin page is dark on light */
 }
 .card {
   max-width: 40rem; margin: 0 auto; padding: 2rem 1.5rem;
@@ -37,7 +38,7 @@
 }
 .preview {
   margin: 0; padding: 1rem 1.1rem; border-radius: 10px; white-space: pre-wrap; word-break: break-word;
-  font: inherit; font-size: 1rem; background: #fff; border: 1px solid rgba(217,184,106,0.45);
+  font: inherit; font-size: 1rem; line-height: 1.6; color: var(--ink); background: #fff; border: 1px solid rgba(217,184,106,0.45);
 }
 .toast {
   position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 1rem);
